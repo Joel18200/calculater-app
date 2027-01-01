@@ -1,4 +1,17 @@
-# Getting Started with Create React App
+# Calculator App
+
+A React calculator project.
+
+## Quick start
+
+From the repository root, install the dependencies and start the development server:
+
+```bash
+npm install
+npm start
+```
+
+Open http://localhost:3000 in your browser.
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
